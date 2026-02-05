@@ -1,0 +1,33 @@
+{
+    "name" : "喝水提醒",
+    "appid" : "__UNI__85AD3D0",
+    "description" : "提醒用户按时喝水，帮助养成规律喝水的习惯",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : true,
+    "uniStatistics" : {
+        "enable" : true
+    },
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3
+    },
+    "h5" : {
+        "title" : "喝水提醒",
+        "domain" : "",
+        "router" : {
+            "mode" : "hash",
+            "base" : "./"
+        },
+        "usingComponents" : true
+    },
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    },
+    "vueVersion" : "3"
+}
